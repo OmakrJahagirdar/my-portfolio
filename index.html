@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Omkar Jahagirdar – B.Sc. Computer Science Student, Web Developer & QA Enthusiast based in Maharashtra, India." />
+  <meta name="keywords" content="Omkar Jahagirdar, portfolio, web developer, QA, computer science, JavaScript, Node.js" />
+  <meta name="author" content="Omkar Jahagirdar" />
+  <meta property="og:title" content="Omkar Jahagirdar | Developer Portfolio" />
+  <meta property="og:description" content="B.Sc. Computer Science Student | Web Developer | QA Enthusiast" />
+  <title>Omkar Jahagirdar | Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dark-mode" data-theme="dark">
+
+  <!-- ═══════════════════════════════ LOADING SCREEN ═══════════════════════════════ -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">OJ</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+      <p class="loader-text">Initialising portfolio…</p>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════ CUSTOM CURSOR ════════════════════════════════ -->
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- ═══════════════════════════════ NAVIGATION ═══════════════════════════════════ -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">OJ<span class="dot">.</span></a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html"    class="nav-link">Home</a></li>
+        <li><a href="about.html"    class="nav-link">About</a></li>
+        <li><a href="skills.html"   class="nav-link">Skills & Certs</a></li>
+        <li><a href="projects.html" class="nav-link">Projects</a></li>
+        <li><a href="contact.html"  class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle theme">
+          <i class="fas fa-moon" id="themeIcon"></i>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════ HERO ═════════════════════════════════════════ -->
+  <section id="hero">
+    <canvas id="particleCanvas"></canvas>
+
+    <div class="hero-content">
+      <div class="hero-text" data-reveal>
+        <p class="hero-eyebrow">Hello, world. I'm</p>
+        <h1 class="hero-name">Omkar<br /><span class="gradient-text">Jahagirdar</span></h1>
+
+        <div class="typing-wrapper">
+          <span class="typing-prefix">I'm a </span>
+          <span id="typingText" class="typing-text"></span>
+          <span class="cursor-blink">|</span>
+        </div>
+
+        <p class="hero-tagline">Building elegant software, one commit at a time.</p>
+
+        <div class="hero-btns">
+          <a href="#" class="btn btn-primary" id="resumeBtn">
+            <i class="fas fa-download"></i> Download Resume
+          </a>
+          <a href="contact.html" class="btn btn-outline">
+            <i class="fas fa-envelope"></i> Contact Me
+          </a>
+        </div>
+
+        <div class="hero-socials">
+          <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a href="mailto:omkar@example.com" aria-label="Email">
+            <i class="fas fa-envelope"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-avatar" data-reveal>
+        <div class="avatar-ring"></div>
+        <div class="avatar-placeholder">
+          <i class="fas fa-user-circle"></i>
+          <span>Omkar</span>
+        </div>
+        <div class="avatar-badge"><i class="fas fa-code"></i> Open to Work</div>
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-down" aria-label="Scroll down">
+      <span></span><span></span>
+    </a>
+  </section>
+
+  <!-- ═══════════════════════════════ ABOUT PREVIEW ════════════════════════════════ -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-tag">Who am I</span>
+        <h2 class="section-title">About Me</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-card glass" data-reveal>
+          <div class="about-icon"><i class="fas fa-terminal"></i></div>
+          <p class="about-text">
+            I am a <strong>Third Year B.Sc. Computer Science</strong> student passionate about software development, web technologies, database management, and quality assurance testing.
+          </p>
+          <p class="about-text">
+            I enjoy building practical applications and continuously improving my technical skills through real-world projects.
+          </p>
+
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-num" data-target="1">0</span>+
+              <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num" data-target="5">0</span>+
+              <span class="stat-label">Certifications</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num" data-target="10">0</span>+
+              <span class="stat-label">Technologies</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-details" data-reveal>
+          <div class="detail-item glass">
+            <i class="fas fa-code"></i>
+            <div>
+              <strong>Web Development</strong>
+              <span>Building responsive, interactive web interfaces.</span>
+            </div>
+          </div>
+          <div class="detail-item glass">
+            <i class="fas fa-vial"></i>
+            <div>
+              <strong>Quality Assurance</strong>
+              <span>Manual testing, UI/UX audit & bug reports.</span>
+            </div>
+          </div>
+          <div style="margin-top: 1.5rem;">
+            <a href="about.html" class="btn btn-primary" style="width: 100%; justify-content: center;">
+              Read Full Bio <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ FEATURED PROJECTS ════════════════════════════ -->
+  <section id="projects" class="section section-alt">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-tag">Highlights</span>
+        <h2 class="section-title">Featured Projects</h2>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <div class="project-card glass" data-reveal data-category="web" data-tags="web">
+          <div class="project-img-placeholder">
+            <i class="fas fa-heartbeat"></i>
+            <span>Prega Care</span>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="tag">Node.js</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <h3 class="project-title">Prega Care</h3>
+            <p class="project-desc">
+              A healthcare management system for pregnant women featuring appointment booking, doctor management, vaccination tracking, and patient records.
+            </p>
+            <div class="project-links">
+              <a href="https://github.com/" target="_blank" class="btn btn-sm btn-outline">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+
+      </div>
+
+      <div style="text-align: center; margin-top: 3.5rem;" data-reveal>
+        <a href="projects.html" class="btn btn-primary">
+          View All Projects <i class="fas fa-tasks"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ CONTACT CTA ══════════════════════════════════ -->
+  <section id="contact-cta" class="section">
+    <div class="container" style="text-align: center;">
+      <div class="glass" style="padding: 4rem 2rem; max-width: 800px; margin: 0 auto;" data-reveal>
+        <span class="section-tag" style="margin-bottom: 1.5rem;">Collaboration</span>
+        <h2 class="section-title" style="margin-bottom: 1.5rem;">Let's Build Something Great Together</h2>
+        <p style="color: var(--text-secondary); max-width: 600px; margin: 0 auto 2.5rem; line-height: 1.8;">
+          I'm currently looking for internships, freelance opportunities, and interesting projects to collaborate on. If you have any inquiries, feel free to drop a message!
+        </p>
+        <a href="contact.html" class="btn btn-primary">
+          Get in Touch <i class="fas fa-paper-plane"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ FOOTER ═══════════════════════════════════════ -->
+  <footer id="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <span class="footer-logo">OJ<span class="dot">.</span></span>
+        <p>Built with passion &amp; lots of coffee.<br />© 2024 Omkar Jahagirdar. All rights reserved.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html">Skills & Certs</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <div class="footer-socials">
+        <a href="https://github.com/" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://linkedin.com/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="mailto:omkar@example.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

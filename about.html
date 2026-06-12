@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="About Omkar Jahagirdar – B.Sc. Computer Science Student, Web Developer, India." />
+  <meta name="keywords"
+    content="Omkar Jahagirdar, portfolio, web developer, QA, computer science, education, achievements" />
+  <meta name="author" content="Omkar Jahagirdar" />
+  <meta property="og:title" content="About | Omkar Jahagirdar" />
+  <meta property="og:description" content="B.Sc. Computer Science Student | Web Developer" />
+  <title>About | Omkar Jahagirdar</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Space+Mono:wght@400;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="dark-mode" data-theme="dark">
+
+  <!-- ═══════════════════════════════ LOADING SCREEN ═══════════════════════════════ -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">OJ</div>
+      <div class="loader-bar">
+        <div class="loader-fill"></div>
+      </div>
+      <p class="loader-text">Loading profile…</p>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════ CUSTOM CURSOR ════════════════════════════════ -->
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- ═══════════════════════════════ NAVIGATION ═══════════════════════════════════ -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">OJ<span class="dot">.</span></a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="skills.html" class="nav-link">Skills & Certs</a></li>
+        <li><a href="projects.html" class="nav-link">Projects</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle theme">
+          <i class="fas fa-moon" id="themeIcon"></i>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="page-main">
+    <!-- ═══════════════════════════════ ABOUT ════════════════════════════════════════ -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-tag">Who am I</span>
+          <h2 class="section-title">About Me</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card glass" data-reveal>
+            <div class="about-icon"><i class="fas fa-terminal"></i></div>
+            <p class="about-text">
+              I am a <strong>Third Year B.Sc. Computer Science</strong> student passionate about software development,
+              web technologies, database management, and quality assurance testing. I enjoy building practical
+              applications and continuously improving my technical skills through real-world projects.
+            </p>
+            <p class="about-text">
+              My journey spans full-stack web development, Java-based systems, and QA analysis. I thrive at the
+              intersection of clean code and meaningful user experiences.
+            </p>
+
+            <div class="about-stats">
+              <div class="stat">
+                <span class="stat-num" data-target="1">0</span>+
+                <span class="stat-label">Projects</span>
+              </div>
+              <div class="stat">
+                <span class="stat-num" data-target="5">0</span>+
+                <span class="stat-label">Certifications</span>
+              </div>
+              <div class="stat">
+                <span class="stat-num" data-target="10">0</span>+
+                <span class="stat-label">Technologies</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-details" data-reveal>
+            <div class="detail-item glass">
+              <i class="fas fa-graduation-cap"></i>
+              <div>
+                <strong>Education</strong>
+                <span>B.Sc. Computer Science, Third Year</span>
+              </div>
+            </div>
+            <div class="detail-item glass">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <strong>Location</strong>
+                <span>Maharashtra, India</span>
+              </div>
+            </div>
+            <div class="detail-item glass">
+              <i class="fas fa-briefcase"></i>
+              <div>
+                <strong>Focus Areas</strong>
+                <span>Web Dev · QA · Backend</span>
+              </div>
+            </div>
+            <div class="detail-item glass">
+              <i class="fas fa-language"></i>
+              <div>
+                <strong>Languages</strong>
+                <span>Marathi, Hindi, English</span>
+              </div>
+            </div>
+            <div class="detail-item glass">
+              <i class="fas fa-heart"></i>
+              <div>
+                <strong>Interests</strong>
+                <span>Open Source · Problem Solving · UI Design</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════ EDUCATION ════════════════════════════════════ -->
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-tag">My path</span>
+          <h2 class="section-title">Education</h2>
+        </div>
+
+        <div class="timeline">
+
+          <div class="timeline-item" data-reveal>
+            <div class="timeline-dot"><i class="fas fa-school"></i></div>
+            <div class="timeline-card glass">
+              <span class="timeline-year">2019</span>
+              <h3>SSC — Secondary School Certificate</h3>
+              <p>Completed 10th standard with a focus on Science and Mathematics.</p>
+              <span class="timeline-badge">Completed</span>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-reveal>
+            <div class="timeline-dot"><i class="fas fa-book-open"></i></div>
+            <div class="timeline-card glass">
+              <span class="timeline-year">2021</span>
+              <h3>HSC — Higher Secondary Certificate</h3>
+              <p>Completed 12th standard with Science stream (Physics, Chemistry, Maths, Computer Science).</p>
+              <span class="timeline-badge">Completed</span>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-reveal>
+            <div class="timeline-dot active"><i class="fas fa-graduation-cap"></i></div>
+            <div class="timeline-card glass active">
+              <span class="timeline-year">2021 – Present</span>
+              <h3>B.Sc. Computer Science</h3>
+              <p>Currently in Third Year. Coursework: Data Structures, DBMS, Web Technologies, Operating Systems,
+                Software Engineering, Java Programming.</p>
+              <span class="timeline-badge in-progress">In Progress</span>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-reveal>
+            <div class="timeline-dot"><i class="fas fa-certificate"></i></div>
+            <div class="timeline-card glass">
+              <span class="timeline-year">2022 – Present</span>
+              <h3>Technical Certifications</h3>
+              <p>Earned multiple certifications in web development, JavaScript, Java, and QA testing from online
+                platforms.</p>
+              <span class="timeline-badge">Ongoing</span>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-reveal>
+            <div class="timeline-dot"><i class="fas fa-rocket"></i></div>
+            <div class="timeline-card glass">
+              <span class="timeline-year">2023 – Present</span>
+              <h3>Personal Projects Journey</h3>
+              <p>Building real-world projects independently — from healthcare systems to QA tools — applying classroom
+                concepts to production-grade code.</p>
+              <span class="timeline-badge">Active</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════ ACHIEVEMENTS ════════════════════════════════ -->
+    <section id="achievements" class="section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-tag">Milestones</span>
+          <h2 class="section-title">Achievements</h2>
+        </div>
+
+        <div class="achievements-grid">
+
+          <div class="achievement-card glass" data-reveal>
+            <div class="ach-icon"><i class="fas fa-star"></i></div>
+            <h3>Academic Excellence</h3>
+            <p>Consistently strong performance in Computer Science core subjects including DBMS, Data Structures, and
+              Web Technologies.</p>
+          </div>
+
+          <div class="achievement-card glass" data-reveal>
+            <div class="ach-icon projects"><i class="fas fa-rocket"></i></div>
+            <h3>Real-World Projects</h3>
+            <p>Independently developed three full-stack and Java-based projects deployed with real database integration
+              and QA-tested outputs.</p>
+          </div>
+
+          <div class="achievement-card glass" data-reveal>
+            <div class="ach-icon skills"><i class="fas fa-brain"></i></div>
+            <h3>Technical Skill Growth</h3>
+            <p>Self-learned Node.js, Express.js, MongoDB, and QA methodologies alongside formal education — completing
+              6+ relevant certifications.</p>
+          </div>
+
+          <div class="achievement-card glass" data-reveal>
+            <div class="ach-icon hackathon"><i class="fas fa-trophy"></i></div>
+            <h3>Hackathon Participation</h3>
+            <p>Participated in college-level hackathons and coding competitions, honing teamwork, rapid prototyping, and
+              problem-solving under pressure.</p>
+          </div>
+
+          <div class="achievement-card glass" data-reveal>
+            <div class="ach-icon qa-ach"><i class="fas fa-shield-alt"></i></div>
+            <h3>QA Initiative</h3>
+            <p>Proactively audited and documented UI/UX issues for web projects, demonstrating QA discipline beyond the
+              standard developer scope.</p>
+          </div>
+
+          <div class="achievement-card glass" data-reveal>
+            <div class="ach-icon oss"><i class="fab fa-github"></i></div>
+            <h3>Open Source Mindset</h3>
+            <p>Maintained clean, well-documented code on GitHub — cultivating best practices in version control,
+              branching, and collaborative development.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ═══════════════════════════════ FOOTER ═══════════════════════════════════════ -->
+  <footer id="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <span class="footer-logo">OJ<span class="dot">.</span></span>
+        <p>Built with passion &amp; lots of coffee.<br />© 2024 Omkar Jahagirdar. All rights reserved.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html">Skills & Certs</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <div class="footer-socials">
+        <a href="https://github.com/" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://linkedin.com/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="mailto:omkar@example.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
